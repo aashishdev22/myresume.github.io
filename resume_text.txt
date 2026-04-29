@@ -1,0 +1,60 @@
+AASHISH DEV
+AI Engineer
+8340343473 aashishdev21@ gmail.com LinkedIn GitHub New Delhi, India
+PROFESSIONAL  SUMMAR Y
+Final-year CS student who ha s shipped end-to-end projects (API + database + UI), including auth and ba sic
+deployment. Improved app stability and load time by opt imizing que ries and fixing pr oduc tion-style issues during bui lds.
+WORK EXPERIENCE
+|
+•Softwar e Development Engineer Full-time
+AmazonJan 2022 - Oct 2024
+Hybrid Hyderabad
+Developed  a data ingestion pipeline  that processed lar ge daily logs and generated summary reports for business
+stakeholders.
+Implemented  background jobs and idempotent processing to safely handle retries and reduce duplicate records.
+Optimized  queries and batching writes, resulting in improved end-to-end processing time; added monitoring for
+failures and latency .
+Documented  the system and created runbooks to assist the team with on-call issues, leading to a 20%
+impr ovement  in operational ef ficiency .
+Technologies / Skills Used:Java, AWS, SQL, Distributed Systems, python, machine learning
+|
+•Andr oid Developer  Intern Internship
+PaytmJun 2024 - Aug 2024
+Hybrid Noida
+Developed  and launched  features for a high-traf fic payments app using Kotlin  and MVVM , resulting in improved
+screen load times and reduced crashes.
+Integrated  REST  APIs  with Retr ofit and OkHttp , implementing caching and retry logic to enhance reliability on
+poor networks.
+Implemented  analytics for key user journeys and created dashboards to monitor latency , funnel drop-of fs, and
+release health.
+Increased  developer velocity by refactoring common components into reusable modules and introducing basic unit
+tests.
+Technologies / Skills Used:Kotlin, MVVM, Retr ofit, OkHttp, Andr oid Studio
+EDUCA TION
+| SGT  UNIVERSITY Gurgaon, India
+MCAAug 2025 - Present
+CGPA:8.57
+PROJECTS
+ResumeForge
+Self Pr ojectMar 2024 - May 2024
+Created  a resume builder that generates ATS-friendly PDFs from structured form inputs.
+Built  a template engine to support multiple layouts without changing user content.
+Added  versioning and one-click export, allowing users to maintain multiple resume variants.
+Integrated  basic validation checks to flag missing sections, weak bullets, and inconsistent dates.
+Technologies / Tools Used:Django, Postgr eSQL, HTML, CSS, JavaScript
+ContestRank
+Self Pr ojectSep 2023 - Nov 2023
+Developed  a coding contest leaderboard that aggregates submissions and generates real-time rankings.
+Implemented  background processing for scoring and updates using Celery  and Redis .
+Designed  APIs for contest creation, problem assignment, and live standings with secure admin controls.
+Impr oved  reliability by adding retries, idempotent updates, and structured logging for debugging.
+Technologies / Tools Used:Django, Celery , Redis, Postgr eSQLSKILLS
+Programming Languages : Java, Python, SQL, python, C, JavaScript, C#, machine learning
+Frameworks & Libraries : Spring Boot, React, Django, numpy , pandas, matpolitlib, tensorflow , seaborn, scikit-
+learn
+Tools & Platforms : Git, GitHub Actions, Docker , Jira
+Databases : PostgreSQL, MongoDB, Redis, MySQL
+Soft Skills : Leadership, Critical Thinking, Collaboration, Communication, Problem Solving,  
+Decision Making, Adaptability , Teamwork, Time Management, Stakeholder  
+Management
+Languages : English, Hindi
